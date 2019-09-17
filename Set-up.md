@@ -1,5 +1,7 @@
+# The Set-up
+
 1. Install VS Code
-2. Install Git
+2. Install Git from: https://git-scm.com/downloads
 3. Clone Repo:
 - Go to working directory, e.g.: cd c:\dev\WebDev
 - type in: git clone https://github.com/money-labs/repo01
