@@ -1,6 +1,8 @@
 # The Set-up
 
 1. Install VS Code
+- Enable "Auto-save"
+
 2. Install Git from: https://git-scm.com/downloads
 3. Clone Repo:
 - Go to working directory, e.g.: cd c:\dev\WebDev
