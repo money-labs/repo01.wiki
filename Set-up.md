@@ -13,3 +13,4 @@
 5. Install VS Code Plugins:
 - open in browser
 - Es Lint
+- Prettier
