@@ -14,3 +14,6 @@
 - open in browser
 - Es Lint
 - Prettier
+
+6. Install XAMPP Portable
+- Address: https://www.apachefriends.org/download.html#641
